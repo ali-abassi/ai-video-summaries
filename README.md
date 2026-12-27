@@ -1,16 +1,17 @@
 # AI video summaries
 
-I'm Ali, an AI engineer. The best conversations about AI are an hour long, and several come out every day. These summaries are how I stay in the loop. Maybe they help you too.
+The best conversations about AI run for an hour, and new ones come out every day. Read them here in five minutes.
 
-**Every episode here has:**
+Each episode gets one page:
 
-- the best moments as short clips
-- a detailed summary with timestamps, so you can jump to the exact minute
-- background on the guest and the topic: what is new, what they have said before
-- the full transcript
-- a link to the full episode
+- **Summary.** What was said, by topic. Every point links to the minute in the video, so you can hear it yourself.
+- **Notes.** The same in a few clean PDF pages, to save or pass on.
+- **Research.** Who is talking, why now, what is really new and what they have said before.
+- **What to doubt.** Claims nobody has checked, and what the speaker gains if you believe them.
+- **Transcript.** The whole conversation, searchable.
+- **Links.** The full episode, the people, and every source used.
 
-If you find it useful, star the repo. On X I'm [@aliabassix](https://x.com/aliabassix). I post the clips there, plus AI, growth experiments and finance.
+I'm Ali, an AI engineer. These summaries help me stay in the loop with what's happening in AI. If they help you too, star the repo and [follow me on X](https://x.com/aliabassix), where I post about AI, growth experiments and finance.
 
 ## Episodes
 
@@ -20,8 +21,8 @@ The first one is on its way.
 
 ## How a page is made
 
-Episodes come from the last 24 hours. Every number, name and quote in a summary is checked against the recording. When a guest claims something that could not be confirmed, the page says so.
+Each episode is new when I start, uploaded within the last 24 hours. Quotes, names and numbers are checked against the recording. If something a guest says could not be confirmed, the page says so.
 
-Found a mistake? [Open an issue](https://github.com/ali-abassi/ai-video-summaries/issues) with the timestamp.
+Found a mistake? [Open an issue](https://github.com/ali-abassi/ai-video-summaries/issues) with the minute.
 
-The episodes belong to the shows that made them. Please watch the originals and follow the hosts. My summaries and notes are free to reuse with a link back ([CC BY 4.0](LICENSE.md)). If you made one of these episodes and want something changed, open an issue.
+There are no videos in here. The episodes belong to the shows that made them, so please watch the originals and follow the hosts. My summaries, notes and research are free to reuse with a link back ([CC BY 4.0](LICENSE.md)). If you made one of these episodes and want something changed, open an issue.

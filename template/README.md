@@ -10,10 +10,10 @@
 
 - **The point in a few words.** What they said, in plain words. [12:34](LINK)
 
-## Clips
+## Best moments
 
-<!-- clips:start -->
-<!-- clips:end -->
+<!-- moments:start -->
+<!-- moments:end -->
 
 ## The full summary
 
@@ -33,4 +33,4 @@
 
 - [Background on the guest and the topic](research.md)
 - [Full transcript](transcript.md)
-- [This summary as a PDF](summary.pdf)
+- [Notes as a PDF](notes.pdf)
