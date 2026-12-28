@@ -1,14 +1,13 @@
-![AI Video Summaries — a play button in one lens, notes in the other](assets/cover.png)
+![AI Video Summaries — a brain wearing glasses reads a book](assets/cover.png)
 
 <p align="center">
   <a href="https://x.com/aliabassix"><img alt="Follow Ali on X" src="assets/follow.svg" width="106"></a>
   <a href="#for-agents"><img alt="For agents" src="assets/agents.svg" width="101"></a>
-  <a href="https://github.com/ali-abassi/ai-video-summaries/issues/new?title=Video%20suggestion%3A%20&amp;body=Video%20link%3A%20%0A%0AWhat%20made%20it%20worth%20watching%3F%20"><img alt="Suggest a video" src="assets/suggest.svg" width="132"></a>
 </p>
 
-**Get the key ideas from an hour-long AI interview in five minutes.** Timestamps take you straight to the source.
+I’m [Ali](https://x.com/aliabassix). I use these notes to keep up with AI and revisit ideas I want to try.
 
-I’m [Ali](https://x.com/aliabassix). I clip interviews to keep up with AI and share the notes and research here.
+Each summary links back to the interview, so you can hear how the guest arrived at an idea and what they’re still unsure about.
 
 ## Episodes
 
