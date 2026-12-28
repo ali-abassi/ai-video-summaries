@@ -1,25 +1,19 @@
-# Background: {title}
+# Research for {title}
 
-**[Watch the full episode]({episode_url})** · [Back to the summary](README.md)
+[Original video]({episode_url}) · [Video info](info.md) · [Summary](summary.md)
 
-## Who is talking
+## Host
 
-<!-- For each guest: what they do now, what they did before, and what they gain if you believe them. Two to four lines, with links. -->
+<!-- Who hosts this show? Describe their background and connection to the subject. Link the source. -->
 
-## Why now
+## Guests
 
-<!-- What happened in the last two weeks that makes this conversation matter. Dates and links. -->
+<!-- For each guest, name their role, relevant work and connection to the claims. Link primary sources. -->
 
-## New in this episode, and already known
+## Topic
 
-| Said here | New? | Where it was said before |
-|---|---|---|
-|  |  |  |
+<!-- What changed recently? Compare specific claims with independent sources. Separate reported facts from predictions. -->
 
 ## Terms
 
-<!-- Only words an engineer from another field would stop at. One line each. -->
-
-## Sources
-
-<!-- Everything opened for this page, with the date. Mark what could not be confirmed. -->
+<!-- Define only the terms readers need. Remove this section when unnecessary. -->
