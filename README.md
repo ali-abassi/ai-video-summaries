@@ -1,13 +1,11 @@
-![AI Video Summaries — a brain wearing glasses reads a book](assets/cover.png)
+![AI Video Summaries — a brain in glasses watches a video on a laptop](assets/cover.png)
 
 <p align="center">
   <a href="https://x.com/aliabassix"><img alt="Follow Ali on X" src="assets/follow.svg" width="106"></a>
   <a href="#for-agents"><img alt="For agents" src="assets/agents.svg" width="101"></a>
 </p>
 
-I’m [Ali](https://x.com/aliabassix). I use these notes to keep up with AI and revisit ideas I want to try.
-
-Each summary links back to the interview, so you can hear how the guest arrived at an idea and what they’re still unsure about.
+Summaries, transcripts and research from AI interviews worth watching.
 
 ## Episodes
 
