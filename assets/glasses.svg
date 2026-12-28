@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Video in one lens, notes in the other</title>
+  <g transform="rotate(-8 250 170)">
+    <path d="M43 114 95 51Q111 30 132 44l45 32M457 112l-47-62q-16-19-38-7l-45 32" stroke="#0b1726" stroke-width="26"/>
+    <path d="M43 107 95 47Q111 26 132 40l45 32M457 105l-47-59q-16-19-38-7l-45 32" stroke="#faf9f2" stroke-width="11"/>
+    <path fill="#0b1726" stroke="#0b1726" stroke-width="13" d="M17 97Q110 77 209 98Q250 108 291 98Q377 77 483 97L482 133Q467 139 463 163L448 225Q438 271 392 276L343 278Q289 278 276 225L259 168Q250 152 241 168L224 225Q211 278 157 278L108 276Q62 271 52 225L37 163Q33 139 18 133Z"/>
+    <path fill="#faf9f2" stroke="#0b1726" stroke-width="7" d="M18 85Q110 65 209 86Q250 96 291 86Q377 65 482 85L481 121Q466 127 462 151L447 213Q437 259 391 264L343 266Q289 266 276 213L259 156Q250 140 241 156L224 213Q211 266 157 266L109 264Q63 259 53 213L38 151Q34 127 19 121Z"/>
+    <path fill="#101e33" stroke="#0b1726" stroke-width="7" d="M70 117Q92 94 186 109Q228 115 212 164L199 208Q191 240 159 241L114 240Q81 238 76 207L65 148Q62 128 70 117Z"/>
+    <path fill="#101e33" stroke="#0b1726" stroke-width="7" d="M430 117Q408 94 314 109Q272 115 288 164L301 208Q309 240 341 241L386 240Q419 238 424 207L435 148Q438 128 430 117Z"/>
+    <path fill="#ff8258" d="M118 142Q118 132 127 137L178 168Q186 173 178 178L127 209Q118 214 118 204Z"/>
+    <path d="M324 147H399M324 172H399M324 197H368" stroke="#faf9f2" stroke-width="12"/>
+    <path d="M32 100h9m418 0h9" stroke="#0b1726" stroke-width="6"/>
+  </g>
+</svg>

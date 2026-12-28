@@ -1,28 +1,46 @@
-# AI video summaries
+![AI Video Summaries — a play button in one lens, notes in the other](assets/cover.png)
 
-The best conversations about AI run for an hour, and new ones come out every day. Read them here in five minutes.
+<p align="center">
+  <a href="https://x.com/aliabassix"><img alt="Follow Ali on X" src="assets/follow.svg" width="106"></a>
+  <a href="#for-agents"><img alt="For agents" src="assets/agents.svg" width="101"></a>
+  <a href="https://github.com/ali-abassi/ai-video-summaries/issues/new?title=Video%20suggestion%3A%20&amp;body=Video%20link%3A%20%0A%0AWhat%20made%20it%20worth%20watching%3F%20"><img alt="Suggest a video" src="assets/suggest.svg" width="132"></a>
+</p>
 
-Each episode gets one page:
+**Get the key ideas from an hour-long AI interview in five minutes.** Timestamps take you straight to the source.
 
-- **Summary.** What was said, by topic. Every point links to the minute in the video, so you can hear it yourself.
-- **Notes.** The same in a few clean PDF pages, to save or pass on.
-- **Research.** Who is talking, why now, what is really new and what they have said before.
-- **What to doubt.** Claims nobody has checked, and what the speaker gains if you believe them.
-- **Transcript.** The whole conversation, searchable.
-- **Links.** The full episode, the people, and every source used.
-
-I'm Ali, an AI engineer. These summaries help me stay in the loop with what's happening in AI. If they help you too, star the repo and [follow me on X](https://x.com/aliabassix), where I post about AI, growth experiments and finance.
+I’m [Ali](https://x.com/aliabassix). I clip interviews to keep up with AI and share the notes and research here.
 
 ## Episodes
 
 <!-- episodes:start -->
-The first one is on its way.
+First summary coming soon. [Clips on X →](https://x.com/aliabassix)
 <!-- episodes:end -->
 
-## How a page is made
+## Inside each episode
 
-Each episode is new when I start, uploaded within the last 24 hours. Quotes, names and numbers are checked against the recording. If something a guest says could not be confirmed, the page says so.
+| Looking for | Where to find it |
+| --- | --- |
+| The best moments | **Summary** with timestamped video links |
+| A copy to save | **PDF notes** for offline reading |
+| Context | **Research** on the guest and their claims |
+| A specific quote | **Transcript** with the original recording |
 
-Found a mistake? [Open an issue](https://github.com/ali-abassi/ai-video-summaries/issues) with the minute.
+## For agents
 
-There are no videos in here. The episodes belong to the shows that made them, so please watch the originals and follow the hosts. My summaries, notes and research are free to reuse with a link back ([CC BY 4.0](LICENSE.md)). If you made one of these episodes and want something changed, open an issue.
+Copy this prompt into your agent.
+
+```text
+Open https://github.com/ali-abassi/ai-video-summaries
+and read the newest episode.
+Pick three ideas I could use in my work.
+For each, give me an example and a timestamped video link.
+Check the wording against the transcript.
+Flag claims the research doesn’t confirm.
+If there are no episodes yet, say so.
+```
+
+Each [episode folder](episodes/) contains `README.md`, `notes.pdf`, `research.md`, `transcript.md` and `episode.json`. The JSON has the original URL, upload date, guests and timestamps.
+
+---
+
+[Report a correction](https://github.com/ali-abassi/ai-video-summaries/issues/new) with the episode and timestamp. You can reuse the summaries, notes and research [with attribution](LICENSE.md). Videos and transcripts belong to the original creators.
