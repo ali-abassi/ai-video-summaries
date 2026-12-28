@@ -1,4 +1,4 @@
-![AI Video Summaries — a brain in glasses watches a video on a laptop](assets/cover.png)
+![AI Video Summaries — a brain in glasses watches a video on a laptop](assets/brain-laptop.png)
 
 <p align="center">
   <a href="https://x.com/aliabassix"><img alt="Follow Ali on X" src="assets/follow.svg" width="106"></a>
